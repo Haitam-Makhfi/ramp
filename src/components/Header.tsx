@@ -1,3 +1,8 @@
+import Nav from "./Nav";
 export default function Header() {
-  return <header></header>;
+  return (
+    <header className="w-screen h-screen bg-[#17332D] text-white">
+      <Nav />
+    </header>
+  );
 }
