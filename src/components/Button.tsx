@@ -11,11 +11,11 @@ export default function Button({
   const buttonRef = useRef<HTMLButtonElement>(null);
   return (
     <button
-      className={`${
+      className={`h-13 ${
         isPrimary ? "bg-secondary text-primary" : "bg-primary text-white"
       } ${
         width === "full" ? "w-full" : null
-      } font-inter-light text-[13px] py-2 px-4 rounded cursor-pointer`}
+      } font-inter-light text-13 px-4 rounded cursor-pointer`}
       ref={buttonRef}
     >
       <p className="opacity-90">{children}</p>
