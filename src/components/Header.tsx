@@ -9,12 +9,12 @@ export default function Header() {
       <Nav />
       <div
         id="headerContent"
-        className="flex flex-col items-center mt-15 max-w-90 mx-auto"
+        className="flex flex-col items-center mt-15 w-[min(100%-40px,60rem)] mx-auto"
       >
         <h1 className="text-white text-[42px]/[44px] text-center">
           Spending made smarter
         </h1>
-        <p className="text-[rgba(255,255,255,0.8)] text-13 text-center min-w-[31ch] mt-4">
+        <p className="text-[rgba(255,255,255,0.8)]">
           Easy-to-use cards, spend limits, approval flows, vendor payments, and
           more — plus an average savings of 5%
         </p>
