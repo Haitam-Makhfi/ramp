@@ -25,12 +25,40 @@
     line-height: 36px;
     letter-spacing: -0.72px;
   }
+  h3 {
+    font-size: 19.22px;
+    text-align: center;
+    line-height: 22px;
+    letter-spacing: 0px;
+  }
   p {
     /* @apply text-[rgba(255,255,255,0.8)] text-13 text-center min-w-[31ch] mt-4; */
     color: rgba(28, 27, 23, 0.8);
     text-align: center;
     min-width: 31ch;
     font-size: 15.13px;
+  }
+}
+@layer components {
+  .standard-container {
+    width: min(100% - 40px, 60rem);
+    margin-inline: auto;
+  }
+  .Intro-Card {
+    background-color: #efefef;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 24px;
+  }
+  .Intro-CC {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .Intro-CC p {
+    color: rgba(28, 27, 23, 0.7);
   }
 }
 body {

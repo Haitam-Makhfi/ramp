@@ -5,13 +5,17 @@ import logo4 from "../assets/imgs/Discord.png";
 import logo5 from "../assets/imgs/Barrry.png";
 import logo6 from "../assets/imgs/Poshmark.png";
 import HeaderCard from "./HeaderCard.tsx";
+import SlidesCard from "./SlidesCard.tsx";
+import BankCard from "./BankCard.tsx";
+import expence from "../assets/imgs/expence.png";
+import travel from "../assets/imgs/homepage-policy.png";
+import AccountingAuto from "../assets/imgs/AccountingAuto.png";
+import autoApprovals from "../assets/imgs/autoApprovals.png";
+import ProcurementSvg from "./ProcurementSvg.tsx";
 export default function Intro() {
   return (
     <section>
-      <div
-        id="introStandardContainer"
-        className="w-[min(100%-40px,60rem)] mx-auto"
-      >
+      <div className="standard-container">
         <h3 className="text-center font-inter-bold">
           Trusted by innovators and industry leaders
         </h3>
@@ -33,6 +37,67 @@ export default function Intro() {
             operations, all on a single platform.
           </p>
         </HeaderCard>
+        <div id="introGrid" className="mt-15 mb-22 grid grid-cols-1 gap-2">
+          <SlidesCard />
+          <div className="Intro-Card pb-6">
+            <div className="Intro-CC">
+              <h3>Global corporate card</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Control your spend globally with unlimited cards and full
+                visibility.
+              </p>
+            </div>
+            <BankCard />
+          </div>
+          <div className="Intro-Card">
+            <div className="Intro-CC mb-8">
+              <h3>Expense management</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Automate expense reporting and control employee expenses at
+                scale.
+              </p>
+            </div>
+            <img src={expence} alt="cellphone img" />
+          </div>
+          <div className="Intro-Card">
+            <div className="Intro-CC mb-8">
+              <h3>Travel</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Build custom travel policies and manage bookings in Ramp’s
+                platform.
+              </p>
+            </div>
+            <img src={travel} alt="flight schedule img" />
+          </div>
+          <div className="Intro-Card pb-26">
+            <div className="Intro-CC">
+              <h3>Accounting automation</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Stay compliant, eliminate errors, and close your books faster.
+              </p>
+            </div>
+            <img src={AccountingAuto} alt="automation example img" />
+          </div>
+          <div className="bg-[#efefef] rounded-lg pt-6">
+            <div className="Intro-CC mb-16">
+              <h3>Accounts payable</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Pay bills faster with automated approvals, anywhere you spend.
+              </p>
+            </div>
+            <img src={autoApprovals} alt="automation example img" />
+          </div>
+          <div className="Intro-Card pb-26">
+            <div className="Intro-CC">
+              <h3>Procurement</h3>
+              <p className="w-[20ch] text-[13px] mt-2">
+                Centralize intake and get early spend visibility with an
+                automated procurement experience. 
+              </p>
+            </div>
+            <ProcurementSvg />
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,15 +1,13 @@
-import Nav from "./Nav";
 import Button from "./Button";
 import heroImg from "../assets/imgs/heroImg.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 export default function Header() {
   return (
-    <header className="w-screen bg-[#17332D] text-primary font-inter">
-      <Nav />
+    <header className="w-screen bg-[#17332D] text-primary font-inter pt-15">
       <div
         id="headerContent"
-        className="flex flex-col items-center mt-15 w-[min(100%-40px,60rem)] mx-auto"
+        className="flex flex-col items-center standard-container"
       >
         <h1 className="text-white text-[42px]/[44px] text-center">
           Spending made smarter
