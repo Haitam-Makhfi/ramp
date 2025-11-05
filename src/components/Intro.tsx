@@ -12,6 +12,7 @@ import travel from "../assets/imgs/homepage-policy.png";
 import AccountingAuto from "../assets/imgs/AccountingAuto.png";
 import autoApprovals from "../assets/imgs/autoApprovals.png";
 import ProcurementSvg from "./ProcurementSvg.tsx";
+import VideoSlider from "./VideoSlider.tsx";
 export default function Intro() {
   return (
     <section>
@@ -87,7 +88,7 @@ export default function Intro() {
             </div>
             <img src={autoApprovals} alt="automation example img" />
           </div>
-          <div className="Intro-Card pb-26">
+          <div className="Intro-Card pb-15">
             <div className="Intro-CC">
               <h3>Procurement</h3>
               <p className="w-[20ch] text-[13px] mt-2">
@@ -99,6 +100,7 @@ export default function Intro() {
           </div>
         </div>
       </div>
+      <VideoSlider />
     </section>
   );
 }
