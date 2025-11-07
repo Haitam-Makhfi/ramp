@@ -25,7 +25,7 @@ export default function Header() {
           placeholder="What's your work email?"
           className="w-full h-13 bg-[rgba(255,255,255,0.4)] text-center rounded mb-2 placeholder:text-primary placeholder:text-13 placeholder:font-inter-light"
         />
-        <Button isPrimary={true} width="full">
+        <Button isPrimary={true} width="full" className="h-13">
           Get started
         </Button>
         <p className="w-[30ch] mt-2 font-inter-light text-center text-[12px] text-[rgba(255,255,255,0.6)]">

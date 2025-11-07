@@ -17,9 +17,39 @@ export default function VideoSlider() {
           className="w-max flex gap-2 mt-8 pb-6 relative left-1/2 -translate-x-1/2"
           style={{}}
         >
-          <VideoContainer src={interview2} />
-          <VideoContainer src={interview1} />
-          <VideoContainer src={interview3} />
+          <VideoContainer src={interview2}>
+            <p className="px-6 text-primary text-[17px]/[22px]">
+              “I’ve heard a lot of positive feedback from new team members about
+              their experience onboarding with Ramp. They are invited to the
+              platform and on that same day, they get a card and they’re able to
+              start their work.”
+            </p>
+            <span className="text-[15px] text-primary/80">
+              Sheila Ellis, Controller
+            </span>
+          </VideoContainer>
+          <VideoContainer src={interview1}>
+            <p className="px-6 text-primary text-[17px]/[22px]">
+              “I’ve heard a lot of positive feedback from new team members about
+              their experience onboarding with Ramp. They are invited to the
+              platform and on that same day, they get a card and they’re able to
+              start their work.”
+            </p>
+            <span className="text-[15px] text-primary/80">
+              Sheila Ellis, Controller
+            </span>
+          </VideoContainer>
+          <VideoContainer src={interview3}>
+            <p className="px-6 text-primary text-[17px]/[22px]">
+              “I’ve heard a lot of positive feedback from new team members about
+              their experience onboarding with Ramp. They are invited to the
+              platform and on that same day, they get a card and they’re able to
+              start their work.”
+            </p>
+            <span className="text-[15px] text-primary/80">
+              Sheila Ellis, Controller
+            </span>
+          </VideoContainer>
         </div>
       </div>
     </div>

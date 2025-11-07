@@ -15,7 +15,7 @@ import ProcurementSvg from "./ProcurementSvg.tsx";
 import VideoSlider from "./VideoSlider.tsx";
 export default function Intro() {
   return (
-    <section>
+    <section className="mb-15">
       <div className="standard-container">
         <h3 className="text-center font-inter-bold">
           Trusted by innovators and industry leaders
