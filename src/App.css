@@ -93,6 +93,13 @@
   .scale-card-content {
     padding-top: 24px;
   }
+  .img-container {
+    width: 317px;
+    height: 351px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
 }
 body {
   font-family: var(--font-inter);
