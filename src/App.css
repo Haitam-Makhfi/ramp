@@ -41,6 +41,27 @@
   .scale-card-content h3 {
     margin-bottom: 8px;
   }
+  .tags {
+    text-transform: uppercase;
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    bottom: 28px;
+    left: 20px;
+    font-size: 9.8px;
+    line-height: 16px;
+  }
+  .tag {
+    background-color: #efefef;
+    padding: 4px 8px;
+    border-radius: 4px;
+  }
+  .tuu {
+    width: 8px;
+    height: 8px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+  }
 }
 @layer components {
   .standard-container {

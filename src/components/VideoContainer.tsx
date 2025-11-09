@@ -17,7 +17,14 @@ export default function VideoContainer({
           (className ? ` ${className}` : "")
         }
       >
-        <video src={src} className="w-full"></video>
+        <video
+          src={src}
+          className="w-full"
+          autoPlay
+          muted
+          playsInline
+          loop
+        ></video>
         <PlaySvg className="absolute bottom-0 left-0" />
       </div>
       <div className="VCC">

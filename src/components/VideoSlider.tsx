@@ -11,7 +11,7 @@ export default function VideoSlider() {
       <h3 className="text-[33px]/[36px]">
         Trusted by innovators and industry leaders
       </h3>
-      <div id="videoWrapper" className="w-full container overflow-hidden">
+      <div id="videoWrapper" className="w-full container overflow-x-auto">
         <div
           ref={videoRapperRef}
           className="w-max flex gap-2 mt-8 pb-6 relative left-1/2 -translate-x-1/2"
