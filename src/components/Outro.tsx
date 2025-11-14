@@ -1,6 +1,7 @@
 import img1 from "../assets/imgs/outoImg1.png";
 import img2 from "../assets/imgs/outroImg2.png";
 import ImgContainer from "./ImgContainer";
+import News from "./News";
 import TextContainer from "./TextContainer";
 export default function Outro() {
   return (
@@ -173,6 +174,7 @@ export default function Outro() {
           </div>
         </div>
       </div>
+      <News />
     </section>
   );
 }

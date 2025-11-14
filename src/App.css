@@ -121,6 +121,31 @@
     background-repeat: no-repeat;
     background-position: center;
   }
+  .news-display-card {
+    width: 260px;
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+  .display-logo {
+    width: 100%;
+    height: 8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .display-content {
+    width: 20ch;
+  }
+  .display-content h4 {
+    font-size: 17.16px;
+  }
+  .display-content p {
+    min-width: 20ch;
+    padding-top: 0.5rem;
+    text-align: left;
+  }
 }
 body {
   font-family: var(--font-inter);
