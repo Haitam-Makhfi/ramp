@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 export default function Header() {
   return (
-    <header className="w-screen bg-[#17332D] text-primary font-inter pt-15">
+    <header className="w-full bg-[#17332D] text-primary font-inter pt-15">
       <div
         id="headerContent"
         className="flex flex-col items-center standard-container"
