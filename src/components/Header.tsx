@@ -9,7 +9,7 @@ export default function Header() {
         id="headerContent"
         className="flex flex-col items-center standard-container"
       >
-        <h1 className="text-white text-[42px]/[44px] text-center">
+        <h1 className="text-white text-[42px]/[44px] text-center pb-6">
           Spending made smarter
         </h1>
         <p className="text-[rgba(255,255,255,0.8)]">
