@@ -80,6 +80,11 @@
   footer ul li {
     font-size: 13.23px;
   }
+  #navLinks li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }
 @layer components {
   .standard-container {

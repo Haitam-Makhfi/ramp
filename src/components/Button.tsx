@@ -14,14 +14,18 @@ export default function Button({
   return (
     <button
       className={
-        `${isPrimary ? "bg-secondary text-primary" : "bg-primary text-white"} ${
+        `${
+          isPrimary
+            ? "bg-secondary text-primary/90"
+            : "bg-primary text-white/90"
+        } ${
           width === "full" ? "w-full" : null
         } font-inter-light px-4 rounded cursor-pointer` +
         (className ? ` ${className}` : "")
       }
       ref={buttonRef}
     >
-      <span className="opacity-90">{children}</span>
+      <span>{children}</span>
     </button>
   );
 }
