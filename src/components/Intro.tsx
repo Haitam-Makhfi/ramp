@@ -17,12 +17,12 @@ export default function Intro() {
   return (
     <section className="mb-15">
       <div className="standard-container">
-        <h3 className="text-center font-inter-bold">
+        <h3 className="text-center font-inter-bold md:hidden">
           Trusted by innovators and industry leaders
         </h3>
         <div
           id="logoGalery"
-          className="grid grid-cols-3 gap-y-10 gap-x-6 justify-items-center mt-8 mb-30 md:grid-cols-6"
+          className="grid grid-cols-3 gap-y-10 gap-x-6 justify-items-center mt-8 mb-30 md:grid-cols-6 md:hidden"
         >
           <img src={logo1} alt="Eventbrite Logo" />
           <img src={logo2} alt="Shopify Logo" />

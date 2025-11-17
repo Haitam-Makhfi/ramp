@@ -1,5 +1,5 @@
 import logo from "../assets/imgs/logo.svg";
-import Button from "./Button";
+import Form from "./Form";
 import googlePlayLogo from "../assets/imgs/google-play-badge.svg";
 export default function Footer() {
   return (
@@ -132,14 +132,15 @@ export default function Footer() {
           </h4>
         </div>
         <div id="footerCtaForm" className="col-span-2 flex flex-col gap-3">
-          <input
+          <Form />
+          {/* <input
             type="text"
             placeholder="What's your work email?"
             className="w-full border border-primary/10 h-14 text-center bg-white"
           />
-          <Button isPrimary={true} width="full" className="h-14">
+          <Button isPrimary={true} className="h-14">
             Get started
-          </Button>
+          </Button> */}
           <p className="text-sm w-[20ch] m-auto">
             No personal credit checks or founder guarantee.
           </p>

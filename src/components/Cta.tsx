@@ -1,4 +1,4 @@
-import Button from "./Button";
+import Form from "./Form";
 export default function Cta() {
   return (
     <section id="callToAction" className="py-13">
@@ -6,17 +6,18 @@ export default function Cta() {
         Time is money. Save both.
       </span>
       <div className="standard-container flex flex-col gap-3">
-        <input
+        {/* <input
           type="text"
           placeholder="What's your work email?"
           className="w-full border border-primary/10 h-14 text-center"
         />
-        <Button isPrimary={true} width="full" className="h-14">
+        <Button isPrimary={true} className="h-14">
           Get started
         </Button>
         <p className="text-sm w-[20ch] m-auto">
           No personal credit checks or founder guarantee.
-        </p>
+        </p> */}
+        <Form />
       </div>
     </section>
   );

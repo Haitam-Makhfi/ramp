@@ -8,7 +8,7 @@ export default function Nav() {
       <img src={Logo} alt="ramp logo" />
       <ul
         id="navLinks"
-        className=" hidden lg:flex gap-5 text-[13.56px] text-[#1f1f1f]"
+        className=" hidden md:flex gap-5 text-[13.56px] text-[#1f1f1f]"
       >
         <li>
           Products
@@ -29,10 +29,10 @@ export default function Nav() {
         <button className="px-5 py-2 bg-[rgba(31,31,31,0.05)] rounded">
           Sign in
         </button>
-        <button className="px-3 py-2 bg-[rgba(31,31,31,0.05)] rounded lg:hidden">
+        <button className="px-3 py-2 bg-[rgba(31,31,31,0.05)] rounded md:hidden">
           <FontAwesomeIcon icon={faBars} />
         </button>
-        <Button isPrimary={true} className="hidden lg:block">
+        <Button isPrimary={true} className="hidden md:block">
           <span className="text-[#1f1f1f] font-inter">See a demo</span>
         </Button>
       </div>
