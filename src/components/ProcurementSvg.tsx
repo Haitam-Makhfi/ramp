@@ -1,8 +1,7 @@
 export default function ProcurementSvg() {
   return (
     <svg
-      width="302"
-      height="241"
+      width="100%"
       viewBox="0 0 302 241"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

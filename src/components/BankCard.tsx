@@ -1,8 +1,7 @@
 export default function BankCard() {
   return (
     <svg
-      width="284"
-      height="244"
+      width="100%"
       viewBox="0 0 284 244"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

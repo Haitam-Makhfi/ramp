@@ -20,7 +20,7 @@ export default function Footer() {
         </div>
         <div className="link-container col-span-2">
           <h4>Products</h4>
-          <ul className="flex-wrap h-60 ">
+          <ul className="h-60 ">
             <li>Corporate card</li>
             <li>Travel</li>
             <li>Procurement</li>

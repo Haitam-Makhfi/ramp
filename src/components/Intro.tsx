@@ -16,7 +16,7 @@ import VideoSlider from "./VideoSlider.tsx";
 export default function Intro() {
   return (
     <section className="mb-15">
-      <div className="standard-container">
+      <div className="w-[min(100%-40px,70rem)] mx-auto">
         <h3 className="text-center font-inter-bold md:hidden">
           Trusted by innovators and industry leaders
         </h3>
@@ -38,60 +38,67 @@ export default function Intro() {
             operations, all on a single platform.
           </p>
         </HeaderCard>
-        <div id="introGrid" className="mt-15 mb-22 grid grid-cols-1 gap-2">
+        <div
+          id="introGrid"
+          className="mt-15 mb-22 grid grid-cols-1 grid-rows-1 lg:auto-rows-[22rem] auto-rows-auto sm:grid-cols-2 md:grid-cols-3 gap-2"
+        >
           <SlidesCard />
-          <div className="Intro-Card pb-6">
+          <div className="Intro-Card pb-6 px-8">
             <div className="Intro-CC">
               <h3>Global corporate card</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Control your spend globally with unlimited cards and full
                 visibility.
               </p>
             </div>
             <BankCard />
           </div>
-          <div className="Intro-Card">
-            <div className="Intro-CC mb-8">
+          <div className="Intro-Card justify-between">
+            <div className="Intro-CC mb-8 sm:mb-0">
               <h3>Expense management</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Automate expense reporting and control employee expenses at
                 scale.
               </p>
             </div>
-            <img src={expence} alt="cellphone img" />
+            <img src={expence} alt="cellphone img" className="w-full" />
           </div>
           <div className="Intro-Card">
             <div className="Intro-CC mb-8">
               <h3>Travel</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Build custom travel policies and manage bookings in Ramp’s
                 platform.
               </p>
             </div>
-            <img src={travel} alt="flight schedule img" />
+            <img src={travel} alt="flight schedule img" className="w-full" />
           </div>
-          <div className="Intro-Card pb-26">
+          <div className="Intro-Card pb-26 sm:pb-0">
             <div className="Intro-CC">
               <h3>Accounting automation</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Stay compliant, eliminate errors, and close your books faster.
               </p>
             </div>
             <img src={AccountingAuto} alt="automation example img" />
           </div>
-          <div className="bg-[#efefef] rounded-lg pt-6">
-            <div className="Intro-CC mb-16">
+          <div className="Intro-Card  justify-between">
+            <div className="Intro-CC justify-between pb-10 md:pb-0">
               <h3>Accounts payable</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Pay bills faster with automated approvals, anywhere you spend.
               </p>
             </div>
-            <img src={autoApprovals} alt="automation example img" />
+            <img
+              src={autoApprovals}
+              alt="automation example img"
+              className="block -translate-x-6"
+            />
           </div>
-          <div className="Intro-Card pb-15">
+          <div className="Intro-Card pb-15 px-4 sm:pb-0">
             <div className="Intro-CC">
               <h3>Procurement</h3>
-              <p className="w-[20ch] text-[13px] mt-2">
+              <p className="w-[30ch] text-[13px] mt-2">
                 Centralize intake and get early spend visibility with an
                 automated procurement experience. 
               </p>

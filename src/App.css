@@ -32,10 +32,10 @@
     letter-spacing: 0px;
   }
   p {
-    /* @apply text-[rgba(255,255,255,0.8)] text-13 text-center min-w-[31ch] mt-4; */
     color: rgba(28, 27, 23, 0.8);
     text-align: center;
-    min-width: 31ch;
+    width: 100%;
+    max-width: 40ch;
     font-size: 15.13px;
   }
   .scale-card-content h3 {
@@ -71,6 +71,7 @@
   .link-container ul {
     color: rgba(28, 27, 23, 0.7);
     display: flex;
+    flex-wrap: wrap;
     flex-direction: column;
     gap: 16px;
   }
@@ -171,5 +172,4 @@
 }
 body {
   font-family: var(--font-inter);
-  /* overflow-x: hidden; */
 }
