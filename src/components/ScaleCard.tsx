@@ -3,5 +3,5 @@ export default function ScaleCard({
 }: {
   children?: React.ReactNode[];
 }) {
-  return <div className="scale-card">{children}</div>;
+  return <div className="scale-card w-full sm:max-w-74">{children}</div>;
 }
