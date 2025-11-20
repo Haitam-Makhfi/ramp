@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 export default function Header() {
   return (
-    <header className="w-full bg-[#17332D] text-primary font-inter pt-15 sm:py-15 flex flex-col ">
+    <header className="w-full bg-[#17332D] text-primary font-inter pt-15 sm:pb-15 lg:pb-0 flex flex-col ">
       <div
         id="headerContent"
         className="flex flex-col items-center standard-container max-w-100"

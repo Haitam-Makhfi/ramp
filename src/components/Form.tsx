@@ -9,7 +9,6 @@ export default function Form() {
       />
       <Button
         isPrimary={true}
-        width="full"
         className="h-13 md:h-[46px] w-full md:w-max text-nowrap"
       >
         Get started
