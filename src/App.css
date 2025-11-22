@@ -51,7 +51,7 @@
     font-size: 9.8px;
     line-height: 16px;
   }
-  .tag {
+  .tags span {
     background-color: #efefef;
     padding: 4px 8px;
     border-radius: 4px;
@@ -137,6 +137,12 @@
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+  }
+  .brand-container {
+    width: 336px;
+    height: 336px;
+    background-color: #ffffff;
+    position: relative;
   }
   .news-display-card {
     width: 260px;

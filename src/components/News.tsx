@@ -3,7 +3,7 @@ import { faArrowLeft, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import img from "../assets/imgs/SpendManagement_Leader_2024.png";
 export default function News() {
   return (
-    <section id="news" className="w-full mb-20">
+    <section id="news" className="w-full">
       <div
         id="newsNav"
         className="standard-container font-inter-bold text-[15.25px] flex justify-between mb-13"

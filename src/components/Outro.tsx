@@ -3,9 +3,10 @@ import img2 from "../assets/imgs/outroImg2.png";
 import ImgContainer from "./ImgContainer";
 import News from "./News";
 import TextContainer from "./TextContainer";
+import BrandContainer from "./BrandContainer";
 export default function Outro() {
   return (
-    <section id="outro" className="bg-[#EFEEEB] pt-20 overflow-hidden">
+    <section id="outro" className="bg-[#EFEEEB] py-20 overflow-hidden">
       <div
         id="outroContent"
         className="standard-container flex flex-col items-center"
@@ -39,7 +40,7 @@ export default function Outro() {
       <div id="outroImgSlider" className="w-full overflow-x-auto">
         <div
           id="outroImgContainer"
-          className="pt-10 pb-15 pr-8 w-max relative left-1/2 -translate-x-[158px] flex gap-4"
+          className="pt-10 pb-15 pr-8 w-max relative left-1/2 -translate-x-[158px] flex gap-4 lg:hidden"
         >
           <ImgContainer src={img1} className="relative">
             <svg
@@ -74,8 +75,8 @@ export default function Outro() {
               </defs>
             </svg>
             <div className="tags">
-              <span className="tag">Software & Technology</span>
-              <span className="tag">Enterprise</span>
+              <span>Software & Technology</span>
+              <span>Enterprise</span>
             </div>
           </ImgContainer>
           <ImgContainer src={img2} className="relative">
@@ -112,7 +113,7 @@ export default function Outro() {
               </defs>
             </svg>
             <div className="tags">
-              <span className="tag">Retail</span>
+              <span>Retail</span>
             </div>
           </ImgContainer>
         </div>
@@ -174,6 +175,12 @@ export default function Outro() {
           </div>
         </div>
       </div>
+
+      <BrandContainer>
+        <div className="tags">
+          <span>Retail</span>
+        </div>
+      </BrandContainer>
       <News />
     </section>
   );
