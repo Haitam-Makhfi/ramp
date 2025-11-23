@@ -44,6 +44,7 @@
   .tags {
     text-transform: uppercase;
     display: flex;
+    flex-wrap: wrap;
     gap: 8px;
     position: absolute;
     bottom: 28px;
@@ -55,6 +56,7 @@
     background-color: #efefef;
     padding: 4px 8px;
     border-radius: 4px;
+    text-wrap: nowrap;
   }
   .tuu {
     width: 8px;

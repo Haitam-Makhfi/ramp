@@ -11,7 +11,7 @@ export default function Outro() {
   return (
     <section
       id="outro"
-      className="bg-[#EFEEEB] py-20 px-5 overflow-hidden lg:grid lg:grid-cols-[repeat(4,minmax(min-content,336px))] lg:gap-3 lg:justify-center"
+      className="bg-[#EFEEEB] py-20 px-5 overflow-hidden lg:grid lg:grid-cols-[repeat(4,minmax(247px,336px))] lg:gap-3 lg:justify-center"
     >
       <div
         id="outroContent"
