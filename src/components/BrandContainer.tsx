@@ -6,5 +6,9 @@ export default function BrandContainer({
   className,
   children,
 }: PropsWithChildren<BrandContainerProps>) {
-  return <div className={"brand-container " + className}>{children}</div>;
+  return (
+    <div className={"brand-container hidden lg:block " + className}>
+      {children}
+    </div>
+  );
 }

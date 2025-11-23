@@ -9,5 +9,4 @@ export default function TextContainer({
       {children}
     </article>
   );
-  // return <article className="flex flex-col">{children}</article>;
 }

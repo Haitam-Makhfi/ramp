@@ -10,7 +10,7 @@ export default function VideoContainer({
   children?: React.ReactNode[];
 }) {
   return (
-    <article className="max-w-84 sm:max-w-180 flex flex-col items-center sm:items-start">
+    <article className="max-w-84 sm:max-w-215 flex flex-col items-center sm:items-start">
       <div
         className={
           `relative cursor-pointer shrink-0 rounded-lg overflow-hidden w-full grow` +
