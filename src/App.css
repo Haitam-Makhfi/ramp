@@ -76,9 +76,10 @@
     flex-wrap: wrap;
     flex-direction: column;
     gap: 16px;
+    width: 100%;
   }
   .link-container ul li {
-    width: 20ch;
+    width: 15ch;
   }
   footer ul li {
     font-size: 13.23px;

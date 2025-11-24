@@ -4,9 +4,9 @@ import googlePlayLogo from "../assets/imgs/google-play-badge.svg";
 export default function Footer() {
   return (
     <footer className="bg-[#efefef] py-10">
-      <div className="standard-container grid grid-cols-2 grid-rows-[repeat(7, minmax(0, auto)]">
-        <div id="LinkHeader" className="col-span-2">
-          <ul className=" w-full flex gap-5 flex-wrap font-inter-bold text-sm mb-10">
+      <div className="standard-container grid max-md:grid-cols-2 md:grid-cols-5 md:gap-x-5 grid-rows-[repeat(7, minmax(0, auto)] auto-cols-[0]">
+        <div id="LinkHeader" className="col-span-2 md:col-span-5 mb-8">
+          <ul className=" w-full flex gap-5 flex-wrap font-inter-bold text-sm mb-10 md:mb-0 ">
             <li>About us</li>
             <li>why ramp</li>
             <li>careers</li>
@@ -18,9 +18,9 @@ export default function Footer() {
             <li>Versus</li>
           </ul>
         </div>
-        <div className="link-container col-span-2">
+        <div className="link-container col-span-2 md:col-span-1 md:row-span-1">
           <h4>Products</h4>
-          <ul className="h-60 ">
+          <ul className="h-65 md:h-auto">
             <li>Corporate card</li>
             <li>Travel</li>
             <li>Procurement</li>
@@ -36,63 +36,80 @@ export default function Footer() {
             <li>Bank connections</li>
           </ul>
         </div>
-        <div className="link-container mt-6 col-start-1 col-end-2">
-          <h4>Solutions</h4>
-          <ul>
-            <li>Startup</li>
-            <li>Small business</li>
-            <li>Mid-market</li>
-            <li>Enterprise</li>
-          </ul>
+        <div className="link-container col-start-1 mt-6 md:col-start-2 md:mt-0">
+          <div className="lkl">
+            <h4>Solutions</h4>
+            <ul>
+              <li>Startup</li>
+              <li>Small business</li>
+              <li>Mid-market</li>
+              <li>Enterprise</li>
+            </ul>
+          </div>
+          <div className="lkl mt-6">
+            <h4>Platform</h4>
+            <ul>
+              <li>Platform overview</li>
+              <li>Accounting automation</li>
+              <li>Intelligence</li>
+              <li>Reporting</li>
+              <li>Savings</li>
+              <li>Integrations</li>
+              <li>Multi-Entity</li>
+              <li>Global</li>
+            </ul>
+          </div>
         </div>
-        <div className="link-container mt-6 row-start-3 row-end-5 col-start-2 -col-end-1">
-          <h4>Customer stories</h4>
-          <ul>
-            <li>Barry's</li>
-            <li>Webflow</li>
-            <li>Glossier</li>
-            <li>Clearbit</li>
-            <li>The Joffrey Ballet</li>
-            <li>Walther Farms</li>
-            <li>Seed</li>
-          </ul>
+        <div className="link-container mt-6 md:col-start-3 md:col-end-4 md:row-start-2 md:row-end-3 md:mt-0 ">
+          <div className="lkl">
+            <h4>Customer stories</h4>
+            <ul>
+              <li>Barry's</li>
+              <li>Webflow</li>
+              <li>Glossier</li>
+              <li>Clearbit</li>
+              <li>The Joffrey Ballet</li>
+              <li>Walther Farms</li>
+              <li>Seed</li>
+            </ul>
+          </div>
+          <div className="lkl mt-6">
+            <h4>Partners</h4>
+            <ul>
+              <li>Partner rewards</li>
+              <li>Find a lender</li>
+              <li>Become a partner</li>
+              <li>Accounting partnerships</li>
+              <li>Affiliate partnerships</li>
+              <li>Alliance partnerships</li>
+              <li>Financial institutions partnerships</li>
+            </ul>
+          </div>
         </div>
-        <div className="link-container mt-6 row-span-2">
-          <h4>Platform</h4>
-          <ul>
-            <li>Platform overview</li>
-            <li>Accounting automation</li>
-            <li>Intelligence</li>
-            <li>Reporting</li>
-            <li>Savings</li>
-            <li>Integrations</li>
-            <li>Multi-Entity</li>
-            <li>Global</li>
-          </ul>
+        <div className="link-container mt-6 row-start-4 row-end-5 md:col-start-4 md:col-end-5 md:row-start-2 md:row-end-3 md:mt-0">
+          <div className="lkl">
+            <h4>Accountants</h4>
+            <ul>
+              <li>Accountant resources</li>
+              <li>Find an accountant</li>
+              <li>NetSuite</li>
+              <li>QuickBooks</li>
+              <li>Xero</li>
+            </ul>
+          </div>
+          <div className="lkl mt-6">
+            <h4>Popular</h4>
+            <ul>
+              <li>Industry spend benchmarks</li>
+              <li>Business credit card with EIN</li>
+              <li>Credit cards for nonprofits</li>
+              <li>Business gas cards</li>
+              <li>Business credit cards with no credit check</li>
+              <li>Business expense cards</li>
+            </ul>
+          </div>
         </div>
-        <div className="link-container mt-6 col-start-2 -col-end-1 ">
-          <h4>Partners</h4>
-          <ul>
-            <li>Partner rewards</li>
-            <li>Find a lender</li>
-            <li>Become a partner</li>
-            <li>Accounting partnerships</li>
-            <li>Affiliate partnerships</li>
-            <li>Alliance partnerships</li>
-            <li>Financial institutions partnerships</li>
-          </ul>
-        </div>
-        <div className="link-container mt-6 col-start-1 col-end-2 ">
-          <h4>Accountants</h4>
-          <ul>
-            <li>Accountant resources</li>
-            <li>Find an accountant</li>
-            <li>NetSuite</li>
-            <li>QuickBooks</li>
-            <li>Xero</li>
-          </ul>
-        </div>
-        <div className="link-container mt-6 col-start-2 -col-end-1 row-span-2">
+        <div className="link-container mt-6 col-start-2 -col-end-1 row-span-2 md:col-start-5 md:col-end-6 md:row-span-1 md:mt-0">
           <h4>Free tools</h4>
           <ul>
             <li>Expense policy template</li>
@@ -108,44 +125,34 @@ export default function Footer() {
             <li>Expense categorization</li>
           </ul>
         </div>
-        <div className="link-container mt-6 col-start-1 col-end-2 ">
-          <h4>Popular</h4>
-          <ul>
-            <li>Industry spend benchmarks</li>
-            <li>Business credit card with EIN</li>
-            <li>Credit cards for nonprofits</li>
-            <li>Business gas cards</li>
-            <li>Business credit cards with no credit check</li>
-            <li>Business expense cards</li>
-          </ul>
-        </div>
-        <div id="footerCtaHeader" className="mt-15 col-span-2">
+        <div id="footerCtaHeader" className="mt-15  col-span-2 md:col-span-1">
           <img src={logo} alt="logo img" />
           <p className="text-[13px] text-left py-3">
             Ramp Business Corporation 28 West 23rd Street, Floor 2 New York, NY
             10010
           </p>
         </div>
-        <div id="footerCtaContent" className="col-span-2 pb-3">
+        <div
+          id="footerCtaContent"
+          className="col-span-2 pb-3 md:col-span-2 md:pl-5 md:mt-15"
+        >
           <h4 className="text-xl/6">
             Join the 25,000+ businesses simplifying their finances with Ramp
           </h4>
         </div>
-        <div id="footerCtaForm" className="col-span-2 flex flex-col gap-3">
+        <div
+          id="footerCtaForm"
+          className="max-w-100 col-span-2 flex flex-col gap-3 md:col-span-2 md:mt-15"
+        >
           <Form />
-          {/* <input
-            type="text"
-            placeholder="What's your work email?"
-            className="w-full border border-primary/10 h-14 text-center bg-white"
-          />
-          <Button isPrimary={true} className="h-14">
-            Get started
-          </Button> */}
-          <p className="text-sm w-[20ch] m-auto">
+          <p className="text-sm w-[20ch] md:max-w-full md:w-full mx-auto">
             No personal credit checks or founder guarantee.
           </p>
         </div>
-        <div id="socials" className="mt-10 flex gap-10">
+        <div
+          id="socials"
+          className="mt-10 flex gap-10 col-span-2 w-fit md:col-start-4 md:col-span-2 md:row-start-4"
+        >
           <div id="stores">
             <img src={googlePlayLogo} alt="" className="mb-4" />
             <svg
@@ -279,7 +286,7 @@ export default function Footer() {
               </defs>
             </svg>
           </div>
-          <div id="media" className="flex gap-6">
+          <div id="media" className="flex gap-6 flex-wrap">
             <svg
               className="w-8 h-8"
               xmlns="http://www.w3.org/2000/svg"
@@ -303,7 +310,7 @@ export default function Footer() {
             </svg>
           </div>
         </div>
-        <p className="col-start-1 -col-end-1 text-left mt-8">
+        <p className="col-span-2 max-w-full text-left mt-8 md:col-start-1 md:col-span-3">
           © 2024 Ramp Business Corporation. “Ramp” and the Ramp logo are
           registered trademarks of the company.The Ramp Visa Commercial Card and
           the Ramp Visa Corporate Card are issued by Sutton Bank and Celtic Bank
