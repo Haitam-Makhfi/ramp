@@ -1,17 +1,69 @@
-// import Button from "./Button";
+import { useRef } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
+import { CustomEase } from "gsap/CustomEase";
+import { SplitText } from "gsap/SplitText";
 import Form from "./Form";
 import heroImg from "../assets/imgs/heroImg.png";
 import heroMainImg from "../assets/imgs/home-hero-main.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
+gsap.registerPlugin(CustomEase, SplitText, useGSAP);
+CustomEase.create(
+  "hop",
+  "M0,0 C0.355,0.022 0.448,0.079 0.5,0.5 C0.542,0.846 0.615,1 1,1",
+);
 export default function Header() {
+  const headerRef = useRef<HTMLHeadingElement>(null);
+  useGSAP(
+    () => {
+      const target = headerRef.current;
+      // document.fonts.ready.then(() => {
+      if (!target || target.querySelector(".char")) return;
+      console.log("target:", target);
+      console.log("innerHTML:", target?.innerHTML);
+      console.log("textContent:", target?.textContent);
+      let split = SplitText.create(target, {
+        type: "chars",
+        // smartWrap: true,
+        charsClass: "char",
+        linesClass: "line",
+      });
+      console.log("split.chars: " + split.chars);
+      console.log("split.chars length " + split.chars.length); // should be 21
+      console.log("split.chars[0].textConten" + split.chars[0].textContent);
+      gsap.from(split.chars, {
+        opacity: 0,
+        y: 20,
+        duration: 0.8,
+        stagger: 0.05,
+        ease: "hop",
+      });
+      // });
+      return () => split.revert();
+      // splitRef.current = split;
+
+      // return () => {
+      //   if (splitRef.current) {
+      //     splitRef.current.revert();
+      //     splitRef.current = null;
+      //   }
+      // };
+    },
+    { scope: headerRef },
+  );
   return (
-    <header className="w-full bg-[#17332D] text-primary font-inter pt-15 sm:pb-15 lg:pb-0 flex flex-col ">
+    <header className="w-full bg-[#17332D] text-primary pt-15 sm:pb-15 lg:pb-0 flex flex-col">
       <div
         id="headerContent"
-        className="flex flex-col items-center standard-container max-w-100"
+        className="flex flex-col items-center standard-container"
       >
-        <h1 className="text-white text-[42px]/[44px] text-center pb-6">
+        <h1
+          className="text-white text-[42px]/[44px] text-center pb-3 w-full"
+          ref={headerRef}
+          data-gramm="false"
+          data-gramm_editor="false"
+        >
           Spending made smarter
         </h1>
         <p className="text-[rgba(255,255,255,0.8)]">

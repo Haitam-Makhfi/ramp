@@ -1,4 +1,7 @@
 @import "tailwindcss";
+body {
+  /* font-family: var(--font-inter); */
+}
 @font-face {
   font-family: "inter";
   src: url(./assets/fonts/static/Inter_18pt-Regular.ttf) format("truetype");
@@ -186,10 +189,12 @@
     padding-top: 0.5rem;
     text-align: left;
   }
+  .char {
+    display: inline-block; /* Important for transforms */
+    border: 1px solid red; /* Debug border */
+  }
 }
-body {
-  font-family: var(--font-inter);
-}
+
 @keyframes carousel {
   from {
     translate: 0;
